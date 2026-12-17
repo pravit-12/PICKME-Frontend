@@ -1,0 +1,5 @@
+export { Reservations } from './pages/shared/Reservations'
+export { Favorites } from './pages/customer/Favorites'
+export { Coupons } from './pages/customer/Coupons'
+export { Notifications } from './pages/shared/Notifications'
+export { Profile } from './pages/shared/Profile'
